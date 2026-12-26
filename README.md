@@ -1,57 +1,39 @@
 # Vietnam Stock Analytics
 
-**An empirical study of stock price, trading volume, and predictive modeling in Vietnam's stock market.**
+**An empirical study of trading volume and price volatility in Vietnam's stock market.**
 
 ## 1. Introduction
 
-Vietnam Stock Analytics is my first personal data analytics project that explores the relationship between stock price movements and trading volume in Vietnam's stock market.
-
-The project aims to combine statistical analysis, exploratory data analysis, and predictive modeling to better understand stock market behavior and investigate whether historical market information can provide useful insights into future price movements.
+Vietnam Stock Analytics is my first personal data analytics project. Retail investors often read a sudden rise in trading volume as a signal. This project examines whether trading volume can actually help give early warning of price volatility.
 
 ## 2. Research Objectives
 
-The main objectives of this project are:
-
-- Analyze the relationship between stock returns and trading volume.
-- Investigate how trading volume changes alongside price movements and market volatility.
-- Compare stock market behavior across selected companies from different industries.
-- Develop predictive models to examine the potential of historical price and volume data in forecasting future returns, price direction, and volatility.
-- Build an interactive dashboard to present analytical findings and model performance.
+- Analyze the relationship between trading volume, returns and volatility.
+- Compare market behavior across companies from different industries.
+- Test whether volume data improves short-term volatility prediction.
+- Build an interactive dashboard that helps individual investors monitor volatility risk.
 
 ## 3. Research Scope
 
 | Component | Description |
 |---|---|
-| Market | Vietnam stock market |
-| Initial exchange | HOSE |
-| Data frequency | Daily |
-| Data type | Historical OHLCV data |
-| Stock selection | Representative companies from different sectors |
-| Research focus | Price, return, trading volume, and volatility |
-
-*The final stock selection and research period will be determined after evaluating data availability and quality.*
+| Exchange | HOSE |
+| Data | Daily OHLCV, 2021–2025 |
+| Stocks | 10 large, liquid companies from different sectors |
+| Forecast horizon | Next 5 trading sessions |
 
 ## 4. Methodology
 
-The project is organized into the following stages:
-
-1. **Data Collection:** Obtain historical stock market data.
-2. **Data Preprocessing:** Clean, validate, and transform the collected data.
-3. **Exploratory Data Analysis:** Examine price movements, trading volume, returns, and volatility.
-4. **Statistical Analysis:** Apply correlation analysis, regression, and statistical tests.
-5. **Predictive Modeling:** Develop and evaluate baseline and machine learning models.
-6. **Visualization:** Build an interactive dashboard to communicate findings.
+1. **Data Collection:** obtain historical market data.
+2. **Data Preprocessing:** clean, validate and adjust the data.
+3. **Exploratory Data Analysis:** examine price, volume and volatility patterns.
+4. **Statistical Analysis:** apply correlation, regression and statistical tests.
+5. **Predictive Modeling:** compare baseline and machine learning models using time-based evaluation.
+6. **Visualization:** present findings in a dashboard.
 
 ## 5. Technology Stack
 
-- **Programming:** Python
-- **Data Analysis:** Pandas, NumPy
-- **Visualization:** Matplotlib, Seaborn
-- **Statistical Analysis:** SciPy, Statsmodels
-- **Machine Learning:** Scikit-learn
-- **Dashboard:** Streamlit
-- **Development Environment:** Jupyter Notebook, VS Code
-- **Version Control:** Git, GitHub
+Python, pandas, NumPy, Matplotlib, Seaborn, SciPy, Statsmodels, scikit-learn, Streamlit, Jupyter Notebook, Git
 
 ## 6. Project Structure
 
@@ -68,22 +50,19 @@ Vietnam-Stock-Analytics/
 └── requirements.txt
 ```
 
-The project structure will be expanded as development progresses.
-
 ## 7. Expected Deliverables
 
-- A structured historical stock market dataset.
-- Exploratory and statistical analysis of stock price and trading volume.
-- Predictive models with appropriate time-series evaluation.
-- An interactive dashboard for exploring analytical results.
-- A final research report documenting methodology, findings, and limitations.
+- A cleaned historical stock dataset
+- Exploratory and statistical analysis
+- Evaluated predictive models
+- An interactive dashboard
+- A final report covering methods, findings and limitations
 
 ## 8. Project Status
 
-**Status:** Initial planning and research design.
-
-This project is currently under development. Research findings and model performance will be documented as the project progresses.
+Initial planning and research design.
 
 ---
+
 
 *Disclaimer: This project is intended for educational and research purposes only. Predictive outputs are not investment recommendations.*
